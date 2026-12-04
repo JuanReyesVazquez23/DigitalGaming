@@ -16,3 +16,6 @@ obj/
 Thumbs.db
 .vs/
 config.bat
+.env
+.env.*
+!.env.example
